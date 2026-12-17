@@ -1,0 +1,110 @@
+country_iso3,country_name,year,source_type,prev_val,value_reconciled,yoy_delta_twh,yoy_pct,flag,classification
+CHN,China,2024,solar,584.15,839.04,254.89,43.63,reconciled_multi_source,unannotated_structural_shift
+CHN,China,2021,wind,466.47,655.8,189.33,40.59,reconciled_multi_source,unannotated_structural_shift
+CHN,China,2023,solar,427.27,584.15,156.88,36.72,reconciled_multi_source,unannotated_structural_shift
+JPN,Japan,2012,nuclear,153.38,15.94,-137.44,-89.61,reconciled_multi_source,verified_event: full-year fukushima nuclear offline
+JPN,Japan,2011,nuclear,288.88,153.38,-135.5,-46.91,high_disagreement,verified_event: post-fukushima nuclear shutdowns
+CHN,China,2022,solar,326.43,427.27,100.84,30.89,reconciled_multi_source,unannotated_structural_shift
+CHN,China,2018,solar,114.31,176.9,62.59,54.76,reconciled_multi_source,unannotated_structural_shift
+JPN,Japan,2011,other,134.86,195.48,60.62,44.95,reconciled_multi_source,unannotated_structural_shift
+DEU,Germany,2023,coal,179.95,124.79,-55.16,-30.65,reconciled_multi_source,unannotated_structural_shift
+CHN,China,2017,solar,64.53,114.31,49.77,77.13,reconciled_multi_source,unannotated_structural_shift
+GBR,United Kingdom,2012,gas,147.5,100.17,-47.33,-32.09,reconciled_multi_source,unannotated_structural_shift
+CHN,China,2013,wind,95.98,141.2,45.22,47.11,reconciled_multi_source,unannotated_structural_shift
+GBR,United Kingdom,2016,coal,75.88,30.67,-45.21,-59.58,reconciled_multi_source,unannotated_structural_shift
+BRA,Brazil,2022,gas,86.96,42.11,-44.85,-51.57,reconciled_multi_source,verified_event: post-drought hydro recovery displacing gas
+GBR,United Kingdom,2016,gas,99.88,143.36,43.48,43.53,reconciled_multi_source,unannotated_structural_shift
+TUR,Turkiye,2021,gas,70.93,110.11,39.18,55.24,reconciled_multi_source,unannotated_structural_shift
+TUR,Turkiye,2022,gas,110.11,73.05,-37.06,-33.66,reconciled_multi_source,unannotated_structural_shift
+TUR,Turkiye,2019,gas,92.48,57.29,-35.2,-38.06,reconciled_multi_source,unannotated_structural_shift
+IND,India,2015,other,65.9,31.44,-34.46,-52.29,high_disagreement,review_source_noise
+DEU,Germany,2022,nuclear,69.13,34.71,-34.42,-49.79,reconciled_multi_source,verified_event: pre-shutdown nuclear reduction
+GBR,United Kingdom,2012,coal,108.44,142.79,34.35,31.68,reconciled_multi_source,unannotated_structural_shift
+IND,India,2013,other,24.19,57.57,33.38,138.01,high_disagreement,review_source_noise
+CHN,China,2011,gas,78.06,108.77,30.7,39.33,high_disagreement,review_source_noise
+IND,India,2022,solar,75.52,105.69,30.17,39.95,reconciled_multi_source,unannotated_structural_shift
+JPN,Japan,2023,nuclear,51.77,80.84,29.07,56.14,reconciled_multi_source,unannotated_structural_shift
+TUR,Turkiye,2019,hydro,59.75,88.64,28.89,48.35,reconciled_multi_source,unannotated_structural_shift
+VNM,Viet Nam,2019,coal,90.78,118.81,28.02,30.87,includes_unsd_estimate,review_source_noise
+DEU,Germany,2023,nuclear,34.71,7.22,-27.49,-79.21,reconciled_multi_source,"verified_event: scheduled nuclear phase-out (isar 2, emsland, neckarwestheim 2)"
+BRA,Brazil,2021,gas,59.48,86.96,27.48,46.2,reconciled_multi_source,verified_event: 2021 hydro drought thermal dispatch spike
+TUR,Turkiye,2015,hydro,40.64,67.15,26.51,65.22,reconciled_multi_source,unannotated_structural_shift
+DEU,Germany,2017,wind,79.92,105.69,25.77,32.24,reconciled_multi_source,unannotated_structural_shift
+CHN,China,2016,solar,38.78,64.53,25.76,66.43,reconciled_multi_source,unannotated_structural_shift
+CHN,China,2011,wind,44.62,70.33,25.71,57.62,reconciled_multi_source,unannotated_structural_shift
+CHN,China,2012,wind,70.33,95.98,25.65,36.47,reconciled_multi_source,unannotated_structural_shift
+BRA,Brazil,2016,gas,82.6,57.53,-25.07,-30.35,reconciled_multi_source,unannotated_structural_shift
+MEX,Mexico,2022,other,57.77,33.87,-23.9,-41.38,high_disagreement,review_source_noise
+VNM,Viet Nam,2018,coal,67.71,90.78,23.07,34.07,reconciled_multi_source,unannotated_structural_shift
+JPN,Japan,2020,nuclear,65.64,43.0,-22.64,-34.49,reconciled_multi_source,unannotated_structural_shift
+BRA,Brazil,2013,gas,46.76,69.0,22.24,47.57,reconciled_multi_source,unannotated_structural_shift
+DEU,Germany,2015,wind,58.5,80.62,22.12,37.82,reconciled_multi_source,unannotated_structural_shift
+USA,United States,2017,solar,53.95,76.03,22.07,40.91,reconciled_multi_source,unannotated_structural_shift
+VNM,Viet Nam,2017,hydro,63.94,85.94,22.0,34.41,reconciled_multi_source,unannotated_structural_shift
+BRA,Brazil,2012,gas,25.1,46.76,21.66,86.33,reconciled_multi_source,unannotated_structural_shift
+VNM,Viet Nam,2015,coal,34.6,55.45,20.84,60.24,reconciled_multi_source,unannotated_structural_shift
+JPN,Japan,2021,nuclear,43.0,63.74,20.74,48.22,high_disagreement,review_source_noise
+BRA,Brazil,2023,solar,30.13,50.63,20.51,68.07,reconciled_multi_source,unannotated_structural_shift
+DEU,Germany,2016,gas,66.94,87.13,20.19,30.16,high_disagreement,review_source_noise
+JPN,Japan,2018,nuclear,29.07,49.11,20.03,68.91,high_disagreement,review_source_noise
+BRA,Brazil,2024,solar,50.63,70.67,20.03,39.56,reconciled_multi_source,unannotated_structural_shift
+TUR,Turkiye,2014,hydro,59.42,40.64,-18.78,-31.61,reconciled_multi_source,unannotated_structural_shift
+VNM,Viet Nam,2021,solar,9.57,27.79,18.22,190.25,reconciled_multi_source,verified_event: full-year 2020-21 solar capacity generation
+CHN,China,2014,solar,8.37,25.13,16.76,200.14,high_disagreement,review_source_noise
+JPN,Japan,2019,nuclear,49.11,65.64,16.53,33.66,reconciled_multi_source,unannotated_structural_shift
+IND,India,2018,solar,23.27,39.61,16.34,70.22,reconciled_multi_source,unannotated_structural_shift
+EGY,Egypt,2018,other,25.78,9.74,-16.04,-62.22,high_disagreement,review_source_noise
+USA,United States,2016,solar,38.32,53.95,15.63,40.79,reconciled_multi_source,unannotated_structural_shift
+USA,United States,2014,solar,12.69,28.1,15.41,121.43,high_disagreement,review_source_noise
+MEX,Mexico,2023,hydro,35.88,20.8,-15.09,-42.04,reconciled_multi_source,unannotated_structural_shift
+CHN,China,2015,solar,25.13,38.78,13.64,54.28,reconciled_multi_source,unannotated_structural_shift
+BRA,Brazil,2022,solar,16.75,30.13,13.37,79.84,reconciled_multi_source,unannotated_structural_shift
+JPN,Japan,2016,nuclear,4.52,17.68,13.15,290.76,high_disagreement,review_source_noise
+VNM,Viet Nam,2011,hydro,28.06,41.13,13.08,46.61,reconciled_multi_source,unannotated_structural_shift
+UKR,Ukraine,2022,coal,35.55,22.84,-12.7,-35.74,reconciled_multi_source,verified_event: wartime grid damage & occupied thermal plants
+GBR,United Kingdom,2017,wind,37.16,49.65,12.49,33.62,reconciled_multi_source,unannotated_structural_shift
+BRA,Brazil,2016,wind,21.63,33.49,11.86,54.85,reconciled_multi_source,unannotated_structural_shift
+JPN,Japan,2015,solar,22.95,34.54,11.59,50.49,reconciled_multi_source,unannotated_structural_shift
+VEN,Venezuela,2023,gas,15.41,3.88,-11.52,-74.79,high_disagreement,review_source_noise
+JPN,Japan,2017,nuclear,17.68,29.07,11.4,64.46,high_disagreement,review_source_noise
+BRA,Brazil,2011,gas,36.48,25.1,-11.38,-31.2,high_disagreement,review_source_noise
+MEX,Mexico,2014,hydro,28.0,38.89,10.89,38.89,reconciled_multi_source,unannotated_structural_shift
+EGY,Egypt,2021,other,2.46,13.19,10.73,435.47,high_disagreement,review_source_noise
+IND,India,2016,wind,32.74,43.45,10.71,32.72,includes_unsd_estimate,review_source_noise
+IND,India,2017,solar,12.58,23.27,10.69,85.02,high_disagreement,review_source_noise
+JPN,Japan,2014,nuclear,10.43,0.0,-10.43,-100.0,reconciled_multi_source,unannotated_structural_shift
+USA,United States,2015,solar,28.1,38.32,10.22,36.36,reconciled_multi_source,unannotated_structural_shift
+JPN,Japan,2014,solar,12.88,22.95,10.07,78.2,high_disagreement,review_source_noise
+GBR,United Kingdom,2019,coal,16.83,6.92,-9.91,-58.89,reconciled_multi_source,unannotated_structural_shift
+VEN,Venezuela,2012,gas,16.88,26.63,9.75,57.79,reconciled_multi_source,unannotated_structural_shift
+BRA,Brazil,2022,coal,17.63,8.02,-9.61,-54.49,high_disagreement,review_source_noise
+BRA,Brazil,2015,wind,12.21,21.63,9.42,77.1,reconciled_multi_source,unannotated_structural_shift
+MEX,Mexico,2023,coal,24.12,32.88,8.76,36.33,high_disagreement,review_source_noise
+MEX,Mexico,2020,coal,25.77,17.15,-8.62,-33.46,high_disagreement,review_source_noise
+GBR,United Kingdom,2013,wind,19.85,28.4,8.55,43.08,reconciled_multi_source,unannotated_structural_shift
+TUR,Turkiye,2024,solar,21.8,29.91,8.11,37.18,high_disagreement,review_source_noise
+ETH,Ethiopia,2024,hydro,18.46,26.55,8.08,43.78,high_disagreement,review_source_noise
+DEU,Germany,2011,solar,11.96,19.99,8.03,67.14,reconciled_multi_source,unannotated_structural_shift
+AUS,Australia,2021,solar,23.84,31.19,7.35,30.82,high_disagreement,review_source_noise
+MEX,Mexico,2022,coal,16.89,24.12,7.23,42.8,high_disagreement,review_source_noise
+DEU,Germany,2024,nuclear,7.22,0.0,-7.22,-100.0,reconciled_multi_source,unannotated_structural_shift
+EGY,Egypt,2012,other,18.11,24.96,6.85,37.85,high_disagreement,review_source_noise
+MEX,Mexico,2019,solar,3.21,9.96,6.75,210.21,high_disagreement,review_source_noise
+DEU,Germany,2012,solar,19.99,26.74,6.75,33.77,reconciled_multi_source,unannotated_structural_shift
+POL,Poland,2024,solar,11.11,17.66,6.56,59.03,reconciled_multi_source,unannotated_structural_shift
+BRA,Brazil,2013,coal,8.46,14.84,6.38,75.34,high_disagreement,review_source_noise
+VEN,Venezuela,2020,other,9.55,3.47,-6.08,-63.67,high_disagreement,review_source_noise
+AUS,Australia,2019,solar,12.28,18.3,6.02,49.03,high_disagreement,review_source_noise
+BRA,Brazil,2021,solar,10.75,16.75,6.0,55.86,reconciled_multi_source,unannotated_structural_shift
+MEX,Mexico,2020,solar,9.96,15.84,5.87,58.93,high_disagreement,review_source_noise
+VNM,Viet Nam,2022,wind,3.34,9.09,5.75,171.83,reconciled_multi_source,unannotated_structural_shift
+GBR,United Kingdom,2011,wind,10.29,15.96,5.68,55.19,reconciled_multi_source,unannotated_structural_shift
+BRA,Brazil,2021,coal,11.98,17.63,5.65,47.15,high_disagreement,review_source_noise
+BRA,Brazil,2014,wind,6.58,12.21,5.63,85.61,reconciled_multi_source,unannotated_structural_shift
+AUS,Australia,2020,solar,18.3,23.84,5.55,30.32,reconciled_multi_source,unannotated_structural_shift
+JPN,Japan,2013,solar,7.37,12.88,5.51,74.86,reconciled_multi_source,unannotated_structural_shift
+JPN,Japan,2013,nuclear,15.94,10.43,-5.51,-34.54,high_disagreement,review_source_noise
+IND,India,2016,solar,7.09,12.58,5.48,77.33,includes_unsd_estimate,review_source_noise
+EGY,Egypt,2022,other,13.19,18.54,5.35,40.54,high_disagreement,review_source_noise
+USA,United States,2013,solar,7.35,12.69,5.34,72.64,high_disagreement,review_source_noise
+UKR,Ukraine,2014,hydro,14.47,9.32,-5.15,-35.61,reconciled_multi_source,unannotated_structural_shift

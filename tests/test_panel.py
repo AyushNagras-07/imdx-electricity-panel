@@ -48,6 +48,8 @@ class TestPanel(unittest.TestCase):
     def test_outputs_and_diagrams_exist(self):
         self.assertTrue((root / "outputs" / "discrepancy_ranked.csv").exists())
         self.assertTrue((root / "outputs" / "transformation_log.csv").exists())
+        self.assertTrue((root / "outputs" / "reconciliation_diagnostics.csv").exists())
+        self.assertTrue((root / "outputs" / "yoy_shocks.csv").exists())
         self.assertTrue((root / "outputs" / "bonus_per_capita_check.csv").exists())
         self.assertTrue((root / "outputs" / "q7_answers.json").exists())
         self.assertTrue((root / "outputs" / "fig_discrepancy_and_q7.png").exists())

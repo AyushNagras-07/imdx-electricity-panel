@@ -11,6 +11,7 @@ fetch:
 run:
 	PYTHONPATH=. $(PYTHON) -m src.fetch_sources
 	PYTHONPATH=. $(PYTHON) -m src.build_panel
+	PYTHONPATH=. $(PYTHON) -m src.quality_audit
 	PYTHONPATH=. $(PYTHON) -m src.make_charts
 	PYTHONPATH=. $(PYTHON) -m unittest discover -s tests -v
 
