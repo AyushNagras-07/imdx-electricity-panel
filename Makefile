@@ -13,9 +13,11 @@ run:
 	PYTHONPATH=. $(PYTHON) -m src.build_panel
 	PYTHONPATH=. $(PYTHON) -m src.quality_audit
 	PYTHONPATH=. $(PYTHON) -m src.make_charts
+	PYTHONPATH=. $(PYTHON) -m src.sql_checks
 	PYTHONPATH=. $(PYTHON) -m unittest discover -s tests -v
 
 test:
+	PYTHONPATH=. $(PYTHON) -m src.sql_checks
 	PYTHONPATH=. $(PYTHON) -m unittest discover -s tests -v
 
 clean:
