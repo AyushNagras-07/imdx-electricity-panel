@@ -11,7 +11,8 @@ Run from a clean clone (no API keys or secrets needed; `data/raw/*` are git-igno
 ```bash
 cp .env.example .env   # optional; defaults work out of the box
 make setup             # installs pandas, numpy, pillow
-make run               # fetch -> build panel.csv -> generate charts -> run unittest suite
+make run               # fetch -> build panel.csv -> audit qa -> charts -> sqlite checks -> unittest
+python3 -m src.inspect_panel MEX 2020   # inspect any country or country-year side by side
 ```
 
 Using Docker:
@@ -27,6 +28,9 @@ make docker-run
 - `src/fetch_sources.py` — Downloads public raw files into `data/raw/` and writes SHA-256 checksums + retrieval timestamps to `data/raw/manifest.json`.
 - `src/build_panel.py` — Cleans, standardizes aliases/units, runs conditional net→gross harmonisation, clusters non-independent feeds, computes discrepancies, reconciles `panel.csv`, runs the bonus per-capita check, and answers Questions 7(a)–(c).
 - `src/make_charts.py` — Generates `docs/source_lineage.png` and `outputs/fig_discrepancy_and_q7.png`.
+- `src/quality_audit.py` — Computes fuel-sum additivity diagnostics (`outputs/reconciliation_diagnostics.csv`) and YoY shock flags (`outputs/yoy_shocks.csv`).
+- `src/sql_checks.py` & `sql/checks.sql` — Loads `panel.csv` into SQLite to cross-verify uniqueness, bounds, single-source widths, and Q7(a) rankings in SQL.
+- `src/inspect_panel.py` — CLI helper to compare reconciled vs source-level values for any country-year.
 - `tests/test_panel.py` — Automated schema, uncertainty-bound, single-source wide-band, and artifact assertions.
 - `docs/source_audit.md` — 20-country selection rationale, exact licence texts, SHA-256 hashes, definitions, and OWID independence verification.
 - `docs/transformation_log.md` — Full transformation rules, UNSD `01BS` / `01CR` fixes, and gross/net harmonisation logic.

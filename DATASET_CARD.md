@@ -28,5 +28,5 @@
 - **Must do:** Preserve source attribution from [NOTICE](NOTICE), preserve `uncertainty_low`/`uncertainty_high`/`flag` when surfacing noisy countries (`VEN`, `MEX`, `NGA`, `VNM`), and respect single-source flags.
 - **Must NOT do:** Claim `n_independent_sources = 3` guarantees three completely independent ground surveys (national ministries often feed multiple compilers), redistribute excluded third-party **Energy Institute** files as part of this bundle, or imply endorsement by Ember, EIA, UNSD, or the World Bank.
 
-## Reproducibility
-Run `make run` from a clean clone to re-verify SHA-256 checksums (`data/raw/manifest.json`), rebuild `panel.csv`, regenerate charts, and run `tests/test_panel.py`.
+## Reproducibility & Companion QA Artifacts
+Run `make run` from a clean clone to re-verify SHA-256 checksums (`data/raw/manifest.json`), rebuild `panel.csv`, generate companion QA tables (`outputs/reconciliation_diagnostics.csv`, `outputs/yoy_shocks.csv`, `outputs/discrepancy_ranked.csv`), execute SQL checks (`sql/checks.sql`), regenerate charts, and run `tests/test_panel.py`.

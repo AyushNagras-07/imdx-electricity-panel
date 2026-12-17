@@ -69,5 +69,35 @@ See visual summary in `outputs/fig_discrepancy_and_q7.png` and full breakdown in
 ## 4. Bonus Sanity Check: Electricity Per Capita (`World Bank SP.POP.TOTL`)
 
 Joining `panel.csv` annual totals with World Bank total population (`outputs/bonus_per_capita_check.csv`) confirms two things:
-1. **Zero unit/magnitude errors (`1000x` GWh bugs ruled out):** High-income grids sit cleanly in `4,278–13,187 kWh/person` (`USA 13,187`, `AUS 10,309`, `JPN 8,032`, `DEU 6,244`), emerging grids in `1,353–6,665` (`CHN 6,665`, `ZAF 3,592`, `BRA 3,332`, `IND 1,353`), and energy-poor grids at the bottom (`NGA 182`, `ETH 138`, `COD 126`).
+1. **Zero unit/magnitude errors (`1000x` GWh bugs ruled out):** High-income grids sit cleanly in `4,278–13,187 kWh/person`, middle-income grids in `1,353–6,665`, and low-access grids at the bottom (`126–182`).
 2. **Real structural outlier caught — Paraguay (`PRY` = `7,750 kWh/person` in 2023):** Higher generation per capita than Germany (`6,244`), China (`6,665`), or Brazil (`3,332`), despite upper-middle-income status. That confirms why generation statistics cannot proxy domestic electricity consumption: 50% of **Itaipu Binacional's** hydro output is allocated to Paraguay (`6.84M` people) even though most of that power is exported to Brazil.
+
+| ISO3 | Country | Income Group | 2023 Total (TWh) | Population (2023) | kWh / Capita |
+| :--- | :--- | :--- | ---: | ---: | ---: |
+| `USA` | United States | High | 4,440.78 | 336,755,052 | 13,187.0 |
+| `AUS` | Australia | High | 274.83 | 26,659,922 | 10,308.6 |
+| `JPN` | Japan | High | 1,000.06 | 124,516,650 | 8,031.6 |
+| `PRY` | Paraguay *(Itaipu distortion)* | Upper-middle | 53.04 | 6,844,146 | 7,750.0 |
+| `CHN` | China | Upper-middle | 9,402.74 | 1,410,710,000 | 6,665.3 |
+| `DEU` | Germany | High | 520.03 | 83,287,273 | 6,243.8 |
+| `POL` | Poland | High | 164.92 | 36,687,353 | 4,495.2 |
+| `GBR` | United Kingdom | High | 293.14 | 68,526,000 | 4,277.7 |
+| `TUR` | Turkiye | Upper-middle | 325.84 | 85,325,965 | 3,818.7 |
+| `ZAF` | South Africa | Upper-middle | 227.08 | 63,212,384 | 3,592.3 |
+| `BRA` | Brazil | Upper-middle | 703.56 | 211,140,729 | 3,332.2 |
+| `MEX` | Mexico | Upper-middle | 377.88 | 129,739,759 | 2,912.6 |
+| `UKR` | Ukraine | Lower-middle | 107.08 | 37,732,836 | 2,837.8 |
+| `VNM` | Viet Nam | Lower-middle | 271.59 | 100,352,192 | 2,706.3 |
+| `VEN` | Venezuela | Unclassified | 71.78 | 28,300,854 | 2,536.3 |
+| `EGY` | Egypt | Lower-middle | 216.75 | 114,535,772 | 1,892.4 |
+| `IND` | India | Lower-middle | 1,945.53 | 1,438,069,596 | 1,352.9 |
+| `NGA` | Nigeria | Lower-middle | 41.44 | 227,882,945 | 181.9 |
+| `ETH` | Ethiopia | Low | 19.17 | 128,691,692 | 149.0 |
+| `COD` | Congo (DRC) | Low | 13.32 | 105,789,731 | 125.9 |
+
+---
+
+## 5. Reconciliation Additivity & YoY Shocks (`src/quality_audit.py`)
+
+- **Additivity check (`outputs/reconciliation_diagnostics.csv`):** Because each of the 7 fuels is reconciled independently via weighted median, the sum of reconciled fuels can diverge slightly from a directly reconciled country total. Across `300` country-years, the maximum residual is **`+7.77%` (`+27.83 TWh`) in `MEX 2021`**, followed by `MEX 2022` (`-3.52%`) and `VEN 2024` (`-2.60%`), confirming that cross-fuel reclassification (`gas` vs `other`) drives non-additivity.
+- **YoY continuity audit (`outputs/yoy_shocks.csv`):** `109` fuel series shifts (`>= 5 TWh` and `>= 30%` YoY) are surfaced and tagged between verified grid events (e.g., `JPN 2012 nuclear -137.44 TWh` post-Fukushima, `BRA 2022 gas -44.85 TWh` hydro recovery, `DEU 2023 nuclear` exit) and source-noise candidates requiring review.
