@@ -1,0 +1,33 @@
+THIRD-PARTY DATA NOTICES AND ATTRIBUTIONS
+
+1. Ember — Yearly Electricity Data
+   - URL: https://ember-energy.org/data/yearly-electricity-data/
+   - Licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
+   - Required Attribution: "Source: Ember, Yearly Electricity Data (Dec 2026 release), CC BY 4.0."
+   - Note: Ember's name and logo are trademarks and are not covered by CC BY 4.0.
+
+2. U.S. Energy Information Administration (EIA) — International Energy Statistics (INTL.zip)
+   - URL: https://www.eia.gov/opendata/bulk/INTL.zip
+   - Licence: U.S. Government Public Domain (17 U.S.C. § 105)
+   - Requested Acknowledgment: "Source: U.S. Energy Information Administration (retrieved Dec 2026)."
+   - Note: Official U.S. EIA logos and marks remain protected trademarks.
+
+3. United Nations Statistics Division (UNSD) — UNdata Energy Statistics Database (DF_UNDATA_ENERGY)
+   - URL: https://data.un.org/ws/rest/data/UNSD,DF_UNDATA_ENERGY/
+   - Terms URL: https://data.un.org/Host.aspx?Content=UNdataUse
+   - Licence: UNdata Free Reuse with Citation ("may be copied freely, duplicated and further distributed provided that UN data is cited as the reference").
+   - Required Attribution: "Source: United Nations Statistics Division (UNSD), UNdata Energy Statistics Database."
+
+4. World Bank Open Data — Population, Total (SP.POP.TOTL, used only for bonus validation)
+   - URL: https://api.worldbank.org/v2/en/indicator/SP.POP.TOTL
+   - Licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
+   - Required Attribution: "Source: World Bank Open Data (SP.POP.TOTL), CC BY 4.0."
+
+5. Our World in Data (OWID) — Energy Data (audit-only check; excluded from panel.csv values)
+   - URL: https://nyc3.digitaloceanspaces.com/owid-public/data/energy/owid-energy-data.csv
+   - Licence: CC BY 4.0 (with underlying third-party attribution to Ember and Energy Institute).
+   - Note: OWID electricity columns duplicate Ember and are NOT counted as independent evidence.
+
+6. Excluded Restricted Source — Energy Institute Statistical Review of World Energy
+   - URL: https://www.energyinst.org/statistical-review/data-downloads
+   - Status: Intentionally excluded from redistribution and `make run` downloads because access requires registration and EI terms restrict extensive reproduction/redistribution without written permission (including third-party S&P Global Platts clauses).

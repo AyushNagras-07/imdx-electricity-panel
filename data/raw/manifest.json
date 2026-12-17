@@ -1,0 +1,62 @@
+{
+  "ember_yearly_electricity.csv": {
+    "source_name": "Ember Yearly Electricity Data",
+    "url": "https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_yearly_global.csv",
+    "licence": "CC BY 4.0",
+    "retrieved_at_utc": "2026-12-17T05:22:18Z",
+    "last_modified": "",
+    "etag": "",
+    "bytes": 16149413,
+    "sha256": "130295933e12e7918c64a998b71aef07e7c139d470b1c0f520a937a1767b3f81"
+  },
+  "eia_intl.zip": {
+    "source_name": "U.S. EIA International Energy Statistics (Bulk)",
+    "url": "https://www.eia.gov/opendata/bulk/INTL.zip",
+    "licence": "U.S. Government Public Domain (17 U.S.C. 105)",
+    "retrieved_at_utc": "2026-12-17T05:22:18Z",
+    "last_modified": "",
+    "etag": "",
+    "bytes": 24714575,
+    "sha256": "2a79be689b8d93787745b129630b1a5a97365ecb4528381d02da490264628857"
+  },
+  "unsd_energy.csv": {
+    "source_name": "UNSD Energy Statistics Database (DF_UNDATA_ENERGY)",
+    "url": "https://data.un.org/ws/rest/data/UNSD,DF_UNDATA_ENERGY/A.356+840+276+156+076+710+392+826+036+616+484+792+600+566+804+704+818+231+180+862.7000+7000T+7000H+7000N+7000S+7000W+7000O.01+018+019+015C+016C+015HY+016HY+015N+016N+015S+016S+015W+016W+015G+016G+015O+016O+015PH+016PH+01CL+01LB+01CP+01PT+01NG+01MG+01DL+01RF+01PP+01CR+01OS+01BI+01RW+01SBF+01LBF+01NRW+0927?startPeriod=2010&endPeriod=2024",
+    "licence": "UNdata Free Reuse with Citation",
+    "retrieved_at_utc": "2026-12-17T05:22:18Z",
+    "last_modified": "",
+    "etag": "",
+    "bytes": 516098,
+    "sha256": "6953140fc82dffa0f0bac97241b75f8dc0c69986ecd394afa336f08f60c20084"
+  },
+  "owid_energy_audit.csv": {
+    "source_name": "Our World in Data Energy Dataset (audit only)",
+    "url": "https://nyc3.digitaloceanspaces.com/owid-public/data/energy/owid-energy-data.csv",
+    "licence": "CC BY 4.0 (contains third-party EI series)",
+    "retrieved_at_utc": "2026-12-17T05:22:18Z",
+    "last_modified": "",
+    "etag": "",
+    "bytes": 9227319,
+    "sha256": "04cd66dc71a96fdae02f5c379d00976e0d9644df807898085489e4a9d082c21f"
+  },
+  "owid_codebook.csv": {
+    "source_name": "Our World in Data Energy Codebook (audit only)",
+    "url": "https://raw.githubusercontent.com/owid/energy-data/master/owid-energy-codebook.csv",
+    "licence": "CC BY 4.0",
+    "retrieved_at_utc": "2026-12-17T05:22:18Z",
+    "last_modified": "",
+    "etag": "",
+    "bytes": 45793,
+    "sha256": "3cc9b7db0d921496e2988568ce3aee5ed41f50431dd234a0663b5f0a4b2e32bb"
+  },
+  "worldbank_population.zip": {
+    "source_name": "World Bank Population Total (SP.POP.TOTL, bonus check)",
+    "url": "https://api.worldbank.org/v2/en/indicator/SP.POP.TOTL?downloadformat=csv",
+    "licence": "CC BY 4.0",
+    "retrieved_at_utc": "2026-12-17T05:22:18Z",
+    "last_modified": "",
+    "etag": "",
+    "bytes": 90306,
+    "sha256": "49c4d1d14aca1ec98f91ae420efcf8294f47455226e6cc0fb1d3fd58daba68bd"
+  }
+}

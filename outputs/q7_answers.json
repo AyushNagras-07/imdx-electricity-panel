@@ -1,0 +1,377 @@
+{
+  "q7a_solar_wind_growth_2015_2023": {
+    "reconciled": [
+      {
+        "iso3": "AUS",
+        "pp_change": 21.41
+      },
+      {
+        "iso3": "DEU",
+        "pp_change": 21.15
+      },
+      {
+        "iso3": "GBR",
+        "pp_change": 19.04
+      },
+      {
+        "iso3": "BRA",
+        "pp_change": 17.05
+      },
+      {
+        "iso3": "POL",
+        "pp_change": 14.76
+      },
+      {
+        "iso3": "VNM",
+        "pp_change": 14.17
+      },
+      {
+        "iso3": "TUR",
+        "pp_change": 12.53
+      }
+    ],
+    "ember": [
+      {
+        "iso3": "DEU",
+        "pp_change": 21.77
+      },
+      {
+        "iso3": "AUS",
+        "pp_change": 21.2
+      },
+      {
+        "iso3": "GBR",
+        "pp_change": 18.86
+      },
+      {
+        "iso3": "BRA",
+        "pp_change": 16.95
+      },
+      {
+        "iso3": "VNM",
+        "pp_change": 15.06
+      },
+      {
+        "iso3": "POL",
+        "pp_change": 14.67
+      },
+      {
+        "iso3": "TUR",
+        "pp_change": 11.83
+      }
+    ],
+    "eia_harmonised": [
+      {
+        "iso3": "AUS",
+        "pp_change": 21.91
+      },
+      {
+        "iso3": "DEU",
+        "pp_change": 20.88
+      },
+      {
+        "iso3": "GBR",
+        "pp_change": 19.83
+      },
+      {
+        "iso3": "BRA",
+        "pp_change": 17.04
+      },
+      {
+        "iso3": "POL",
+        "pp_change": 14.57
+      },
+      {
+        "iso3": "VNM",
+        "pp_change": 13.95
+      },
+      {
+        "iso3": "TUR",
+        "pp_change": 12.51
+      }
+    ],
+    "unsd": [
+      {
+        "iso3": "DEU",
+        "pp_change": 21.0
+      },
+      {
+        "iso3": "AUS",
+        "pp_change": 20.03
+      },
+      {
+        "iso3": "GBR",
+        "pp_change": 18.75
+      },
+      {
+        "iso3": "BRA",
+        "pp_change": 16.97
+      },
+      {
+        "iso3": "POL",
+        "pp_change": 14.47
+      },
+      {
+        "iso3": "VNM",
+        "pp_change": 14.0
+      },
+      {
+        "iso3": "TUR",
+        "pp_change": 12.45
+      }
+    ]
+  },
+  "q7a_growth_uncertainty_pp": {
+    "AUS": {
+      "growth_low_pp": 19.09,
+      "growth_high_pp": 21.87
+    },
+    "BRA": {
+      "growth_low_pp": 16.78,
+      "growth_high_pp": 17.05
+    },
+    "CHN": {
+      "growth_low_pp": 11.73,
+      "growth_high_pp": 11.76
+    },
+    "COD": {
+      "growth_low_pp": 0.0,
+      "growth_high_pp": 1.52
+    },
+    "DEU": {
+      "growth_low_pp": 19.94,
+      "growth_high_pp": 22.24
+    },
+    "EGY": {
+      "growth_low_pp": 3.65,
+      "growth_high_pp": 5.06
+    },
+    "ETH": {
+      "growth_low_pp": -7.92,
+      "growth_high_pp": -1.44
+    },
+    "GBR": {
+      "growth_low_pp": 18.57,
+      "growth_high_pp": 19.76
+    },
+    "IND": {
+      "growth_low_pp": 6.97,
+      "growth_high_pp": 8.4
+    },
+    "JPN": {
+      "growth_low_pp": 6.74,
+      "growth_high_pp": 7.41
+    },
+    "MEX": {
+      "growth_low_pp": 8.66,
+      "growth_high_pp": 8.98
+    },
+    "NGA": {
+      "growth_low_pp": 0.56,
+      "growth_high_pp": 2.61
+    },
+    "POL": {
+      "growth_low_pp": 14.44,
+      "growth_high_pp": 14.77
+    },
+    "PRY": {
+      "growth_low_pp": 0.0,
+      "growth_high_pp": 0.0
+    },
+    "TUR": {
+      "growth_low_pp": 11.43,
+      "growth_high_pp": 12.71
+    },
+    "UKR": {
+      "growth_low_pp": 5.23,
+      "growth_high_pp": 7.6
+    },
+    "USA": {
+      "growth_low_pp": 8.88,
+      "growth_high_pp": 10.16
+    },
+    "VEN": {
+      "growth_low_pp": -0.05,
+      "growth_high_pp": 0.09
+    },
+    "VNM": {
+      "growth_low_pp": 13.83,
+      "growth_high_pp": 15.76
+    },
+    "ZAF": {
+      "growth_low_pp": 4.94,
+      "growth_high_pp": 9.75
+    }
+  },
+  "q7b_coal_share_top_unreliable_countries": [
+    {
+      "iso3": "JPN",
+      "mean": 4.23,
+      "max": 6.23
+    },
+    {
+      "iso3": "VNM",
+      "mean": 2.12,
+      "max": 7.73
+    },
+    {
+      "iso3": "ZAF",
+      "mean": 2.01,
+      "max": 3.84
+    },
+    {
+      "iso3": "MEX",
+      "mean": 1.8,
+      "max": 4.81
+    },
+    {
+      "iso3": "CHN",
+      "mean": 1.38,
+      "max": 2.07
+    },
+    {
+      "iso3": "AUS",
+      "mean": 1.35,
+      "max": 2.47
+    },
+    {
+      "iso3": "IND",
+      "mean": 1.35,
+      "max": 3.42
+    },
+    {
+      "iso3": "UKR",
+      "mean": 1.06,
+      "max": 1.91
+    }
+  ],
+  "q7b_coal_share_worst_years": [
+    {
+      "iso3": "VNM",
+      "year": 2019,
+      "spread_pp": 7.73,
+      "ember_share_pct": 50.72,
+      "eia_harm_share_pct": 50.14,
+      "unsd_share_pct": 42.99
+    },
+    {
+      "iso3": "JPN",
+      "year": 2023,
+      "spread_pp": 6.23,
+      "ember_share_pct": 32.47,
+      "eia_harm_share_pct": 27.31,
+      "unsd_share_pct": 26.25
+    },
+    {
+      "iso3": "JPN",
+      "year": 2024,
+      "spread_pp": 5.51,
+      "ember_share_pct": 32.26,
+      "eia_harm_share_pct": 27.88,
+      "unsd_share_pct": 26.75
+    },
+    {
+      "iso3": "JPN",
+      "year": 2022,
+      "spread_pp": 5.5,
+      "ember_share_pct": 33.73,
+      "eia_harm_share_pct": 30.89,
+      "unsd_share_pct": 28.23
+    },
+    {
+      "iso3": "JPN",
+      "year": 2021,
+      "spread_pp": 5.42,
+      "ember_share_pct": 33.66,
+      "eia_harm_share_pct": 30.11,
+      "unsd_share_pct": 28.24
+    },
+    {
+      "iso3": "JPN",
+      "year": 2020,
+      "spread_pp": 5.26,
+      "ember_share_pct": 33.66,
+      "eia_harm_share_pct": 29.99,
+      "unsd_share_pct": 28.4
+    },
+    {
+      "iso3": "MEX",
+      "year": 2023,
+      "spread_pp": 4.81,
+      "ember_share_pct": 3.97,
+      "eia_harm_share_pct": 8.78,
+      "unsd_share_pct": 8.65
+    },
+    {
+      "iso3": "JPN",
+      "year": 2018,
+      "spread_pp": 4.81,
+      "ember_share_pct": 33.31,
+      "eia_harm_share_pct": 31.72,
+      "unsd_share_pct": 28.49
+    }
+  ],
+  "q7c_zaf_2023_solar_vs_wind": [
+    {
+      "source_type": "wind",
+      "value_reconciled": 9.72,
+      "uncertainty_low": 9.526,
+      "uncertainty_high": 11.6,
+      "_ember_twh": 11.6,
+      "_eia_harm_twh": 9.72,
+      "_unsd_twh": 9.72
+    },
+    {
+      "source_type": "solar",
+      "value_reconciled": 13.91,
+      "uncertainty_low": 6.667,
+      "uncertainty_high": 14.743,
+      "_ember_twh": 14.743,
+      "_eia_harm_twh": 13.91,
+      "_unsd_twh": 6.667
+    }
+  ],
+  "audit": {
+    "unsd_max_thermal_balance_diff_twh": 0.00055,
+    "owid_vs_ember_exact_match": {
+      "coal": {
+        "n": 294,
+        "exact_match_within_0_01_twh": 237,
+        "match_rate_pct": 80.61
+      },
+      "gas": {
+        "n": 294,
+        "exact_match_within_0_01_twh": 249,
+        "match_rate_pct": 84.69
+      },
+      "hydro": {
+        "n": 295,
+        "exact_match_within_0_01_twh": 234,
+        "match_rate_pct": 79.32
+      },
+      "nuclear": {
+        "n": 296,
+        "exact_match_within_0_01_twh": 277,
+        "match_rate_pct": 93.58
+      },
+      "wind": {
+        "n": 295,
+        "exact_match_within_0_01_twh": 257,
+        "match_rate_pct": 87.12
+      },
+      "solar": {
+        "n": 295,
+        "exact_match_within_0_01_twh": 217,
+        "match_rate_pct": 73.56
+      }
+    },
+    "panel_rows": 2100,
+    "single_source_rows": 266,
+    "single_source_nonzero_rows": 106,
+    "sensitivity_usa_mean_raw_spread_twh": 233.93,
+    "sensitivity_usa_mean_selective_spread_twh": 36.23,
+    "sensitivity_chn_2024_raw_spread_twh": 61.87,
+    "sensitivity_chn_2024_selective_spread_twh": 61.87,
+    "sensitivity_chn_2024_blanket5_spread_twh": 560.06
+  }
+}
